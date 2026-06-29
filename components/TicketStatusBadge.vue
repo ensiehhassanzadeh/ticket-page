@@ -31,7 +31,7 @@ const badgeClass = computed(() => {
 </script>
 
 <template>
-  <span class="inline-flex items-center rounded-full px-3 py-1 text-xs font-medium" :class="badgeClass">
+  <span class="inline-flex items-center rounded-full px-3 py-1 text-xs font-medium whitespace-nowrap" :class="badgeClass">
     {{ title }}
   </span>
 </template>

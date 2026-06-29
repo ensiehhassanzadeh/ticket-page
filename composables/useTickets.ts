@@ -38,6 +38,11 @@ export const useTickets = () => {
     }
   }
 
+  const onSearch = async () => {
+    page.value = 1
+    await loadTickets()
+  }
+
   return {
     tickets,
     loading,
@@ -48,6 +53,7 @@ export const useTickets = () => {
     totalPages,
     search,
     status,
-    loadTickets
+    loadTickets,
+    onSearch
   }
 }

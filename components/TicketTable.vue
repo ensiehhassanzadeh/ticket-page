@@ -47,7 +47,7 @@ const badgeClass = (status: number) => {
               وضعیت
             </th>
 
-            <th class="px-6 py-4 text-right text-sm font-semibold text-slate-500">
+            <th class="px-6 py-4 text-right text-sm font-semibold text-slate-500 whitespace-nowrap">
               آخرین بروزرسانی
             </th>
           </tr>
