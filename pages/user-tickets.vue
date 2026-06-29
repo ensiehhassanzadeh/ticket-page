@@ -7,7 +7,8 @@ const {
   error,
   loadTickets,
   onSearch,
-  search
+  search,
+  status
 } = useTickets()
 
 onMounted(loadTickets)
@@ -31,7 +32,10 @@ const onPageChange = async (newPage: number) => {
     </template>
   </AppHeader>
 
-  <TicketSearch v-model="search" @search="onSearch" class="mb-5" />
+  <div class="mb-5 flex flex-col gap-4 lg:flex-row lg:items-center">
+    <TicketSearch v-model="search" @search="onSearch" class="grow" />
+    <TicketStatusTabs v-model="status" @search="onSearch" />
+  </div>
 
   <div v-if="loading" class="rounded-3xl bg-white p-10 text-center">
     در حال بارگذاری...

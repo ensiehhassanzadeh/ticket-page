@@ -1,8 +1,24 @@
-import { TicketStatus } from "../types/ticket";
+import { TicketStatus } from '~/types/ticket'
 
-export const TicketStatusLabel = {
-  [TicketStatus.Waiting]: "در انتظار پاسخ",
-  [TicketStatus.Reviewing]: "در حال بررسی",
-  [TicketStatus.Answered]: "پاسخ داده شده",
-  [TicketStatus.Closed]: "بسته شده",
-}
+export const ticketStatuses = [
+  {
+    label: 'همه',
+    value: undefined
+  },
+  {
+    label: 'در انتظار پاسخ',
+    value: TicketStatus.Waiting
+  },
+  {
+    label: 'در حال بررسی',
+    value: TicketStatus.Reviewing
+  },
+  {
+    label: 'پاسخ داده شده',
+    value: TicketStatus.Answered
+  },
+  {
+    label: 'بسته شده',
+    value: TicketStatus.Closed
+  }
+]
