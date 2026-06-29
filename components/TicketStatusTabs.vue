@@ -18,12 +18,12 @@ watch(model, () => {
 </script>
 
 <template>
-  <div class="flex flex-wrap gap-2 justify-center">
-    <button v-for="item in ticketStatuses" :key="item.label" class="rounded-xl border px-4 py-2 text-sm transition"
+  <div class="flex flex-wrap justify-center items-center rounded-2xl bg-slate-100 p-1 transition-all duration-200">
+    <button v-for="item in ticketStatuses" :key="item.label" class="rounded-xl px-4 py-2 text-sm mx-1"
       :class="[
         model === item.value
-          ? 'border-blue-600 bg-blue-600 text-white'
-          : 'border-slate-200 bg-white hover:bg-slate-100'
+          ? 'bg-white text-primary-600 shadow-sm font-semibold'
+          : 'text-slate-600 hover:bg-white/70'
       ]" @click="model = item.value">
       {{ item.label }}
     </button>

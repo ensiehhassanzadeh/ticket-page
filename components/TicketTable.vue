@@ -29,7 +29,7 @@ const badgeClass = (status: number) => {
   <div class="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
     <div class="overflow-x-auto">
       <table class="min-w-full">
-        <thead class="border-b bg-slate-50">
+        <thead class="border-b bg-slate-100 tracking-wide font-bold">
           <tr>
             <th class="px-6 py-4 text-right text-sm font-semibold text-slate-500">
               شناسه
@@ -54,17 +54,17 @@ const badgeClass = (status: number) => {
         </thead>
 
         <tbody>
-          <tr v-for="ticket in tickets" :key="ticket.id" class="border-b border-slate-100 transition hover:bg-slate-50">
+          <tr v-for="ticket in tickets" :key="ticket.id" class="border-b border-slate-100 hover:bg-primary-50 hover:shadow-sm cursor-pointer transition-all duration-200">
             <td class="px-6 py-5 font-medium">
               #{{ ticket.id }}
             </td>
 
             <td class="px-6 py-5">
-              <div class="font-medium text-slate-800">
+              <div class="font-semibold text-slate-800">
                 {{ ticket.title }}
               </div>
 
-              <div class="mt-1 line-clamp-1 text-sm text-slate-500">
+              <div class="mt-1 line-clamp-1 text-sm leading-6 text-slate-500">
                 {{ ticket.description }}
               </div>
             </td>
