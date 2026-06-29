@@ -1,76 +1,109 @@
-# Nuxt Minimal Starter
+# Support Tickets - Nuxt 3 Technical Test
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+This project is a technical assessment built with **Nuxt 3**, **TypeScript**, and **Tailwind CSS**.
 
-## Setup
+## Tech Stack
 
-Make sure to install dependencies:
+- Nuxt 3
+- Vue 3
+- TypeScript
+- Tailwind CSS
+- VueUse
+- Fetch API
+
+## Requirements
+
+- Node.js >= 20
+- npm >= 10
+
+## Installation
 
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+## Run Development Server
 
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+The application will be available at:
 
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+```
+http://localhost:3000
 ```
 
-Locally preview production build:
+## Project Structure
 
-```bash
-# npm
-npm run preview
+```
+components/
+├── AppHeader.vue
+├── TicketPagination.vue
+├── TicketSearch.vue
+├── TicketStatusBadge.vue
+├── TicketStatusTabs.vue
+└── TicketTable.vue
 
-# pnpm
-pnpm preview
+composables/
+└── useTickets.ts
 
-# yarn
-yarn preview
+services/
+└── ticket.service.ts
 
-# bun
-bun run preview
+types/
+└── ticket.ts
+
+constants/
+└── ticket-status.ts
+
+pages/
+└── user-tickets.vue
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
-"# ticket-page" 
+## API
+
+API calls are encapsulated inside:
+
+```
+services/ticket.service.ts
+```
+
+Business logic and state management are handled in:
+
+```
+composables/useTickets.ts
+```
+
+## Features
+
+- Display support tickets
+- Server-side pagination
+- Ticket search with debounce
+- Filter tickets by status
+- Loading state
+- Error state
+- Responsive layout
+- Reusable status badge component
+- Reusable filter tabs
+- TypeScript support
+
+## Technical Decisions
+
+- API layer is separated from UI components.
+- Business logic is handled inside a composable.
+- Components are designed to be reusable and maintainable.
+- TypeScript interfaces are used to avoid `any`.
+- Tailwind CSS is used for styling and responsive design.
+
+## Future Improvements
+
+Given more time, the following improvements would be added:
+
+- Skeleton loading
+- Route query synchronization
+- Unit tests
+- Accessibility improvements
+- Better mobile table layout
+- Toast notifications
+- Better error handling
